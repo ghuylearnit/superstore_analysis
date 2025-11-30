@@ -1,0 +1,8 @@
+pandas
+numpy
+matplotlib
+seaborn
+reportlab
+python-pptx
+streamlit
+statsmodels
